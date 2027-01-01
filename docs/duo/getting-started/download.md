@@ -107,6 +107,7 @@ Third-party images have not been rigorously tested and may have unknown issues. 
 |:---- |:---- |:---- |:---- |:---- |
 | Fedora 41 | [Download](https://mirror.iscas.ac.cn/fedora-riscv/dl/Milk-V/DuoS/images/latest/) | - | Fedora-V Force | root/riscv |
 | Debian | [Download](https://github.com/scpcom/sophgo-sg200x-debian/releases) | [Github](https://github.com/scpcom/sophgo-sg200x-debian) | [@scpcom](https://github.com/scpcom) & [@Fishwaldo](https://github.com/Fishwaldo) | root/rv and debian/rv |
+| Debian 13 (CorBian) | [Download](https://github.com/corcor-org/CorBian/releases/tag/v0.3.1) | [Website](https://corbian.corcor.org/) [GitHub](https://github.com/corcor-org/CorBian) | [@corcor-org](https://github.com/corcor-org) | root / corcor (expired; password change forced on first login) |
 | NuttX | [Download](https://github.com/lupyuen/nuttx-sg2000/releases) | [Github](https://github.com/lupyuen/nuttx-sg2000) | [@lupyuen](https://github.com/lupyuen) | |
 
 </div>
