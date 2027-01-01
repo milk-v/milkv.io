@@ -107,6 +107,7 @@ mv /mnt/system/blink.sh_backup /mnt/system/blink.sh && sync
 |:---- |:---- |:---- |:---- |:---- |
 | Fedora 41 | [Download](https://mirror.iscas.ac.cn/fedora-riscv/dl/Milk-V/DuoS/images/latest/) | - | Fedora-V Force | root/riscv |
 | Debian | [Download](https://github.com/Fishwaldo/sophgo-sg200x-debian/releases) | [Github](https://github.com/Fishwaldo/sophgo-sg200x-debian) | [@Fishwaldo](https://github.com/Fishwaldo) | |
+| Debian 13 (CorBian) | [下载](https://github.com/corcor-org/CorBian/releases/tag/v0.3.1) | [网站](https://corbian.corcor.org/) [GitHub](https://github.com/corcor-org/CorBian) | [@corcor-org](https://github.com/corcor-org) | root / corcor（已过期，首次登录强制修改密码） |
 | NuttX | [Learn more](https://github.com/lupyuen/nuttx-sg2000) | [Github](https://github.com/lupyuen/nuttx-sg2000) | [@lupyuen](https://github.com/lupyuen) | |
 
 </div>
